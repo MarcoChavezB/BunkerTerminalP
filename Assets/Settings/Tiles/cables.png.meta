@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: f1c0649e12cff97f380ab40a0b1a4686
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7041902080849675399
+    second: cables_0
+  - first:
+      213: -5565286649628763416
+    second: cables_1
+  - first:
+      213: 2049531948136515068
+    second: cables_2
+  - first:
+      213: 2498024159128877628
+    second: cables_3
+  - first:
+      213: -1161121651793718915
+    second: cables_4
+  - first:
+      213: -3826895563469713992
+    second: cables_5
+  - first:
+      213: -8458826742334295160
+    second: cables_6
+  - first:
+      213: 2701380471573764866
+    second: cables_7
+  - first:
+      213: 5931277334741512042
+    second: cables_8
+  - first:
+      213: 4922226042368381004
+    second: cables_9
+  - first:
+      213: 6356853106373217576
+    second: cables_10
+  - first:
+      213: -3828028270231756163
+    second: cables_11
+  - first:
+      213: 3407853759685389702
+    second: cables_12
+  - first:
+      213: 6902516499308176384
+    second: cables_13
+  - first:
+      213: 34923516089321756
+    second: cables_14
+  - first:
+      213: -829476655395719933
+    second: cables_15
+  - first:
+      213: 8542278696499400765
+    second: cables_16
+  - first:
+      213: -612891945662548201
+    second: cables_17
+  - first:
+      213: 7871415652467297690
+    second: cables_18
+  - first:
+      213: -5481752673345619417
+    second: cables_19
+  - first:
+      213: -4148745979255485273
+    second: cables_20
+  - first:
+      213: 2127510429384317977
+    second: cables_21
+  - first:
+      213: -3899370458798619409
+    second: cables_22
+  - first:
+      213: -1748211817197283038
+    second: cables_23
+  - first:
+      213: -775143771498342066
+    second: cables_24
+  - first:
+      213: -6372799667186142966
+    second: cables_25
+  - first:
+      213: -2582188305549480677
+    second: cables_26
+  - first:
+      213: -2657192518106411301
+    second: cables_27
+  - first:
+      213: 1920435226449406790
+    second: cables_28
+  - first:
+      213: 2625981890670140025
+    second: cables_29
+  - first:
+      213: 7056139719413890199
+    second: cables_30
+  - first:
+      213: -877993985170917991
+    second: cables_31
+  - first:
+      213: 2661580462397801595
+    second: cables_32
+  - first:
+      213: 2802095289172792605
+    second: cables_33
+  - first:
+      213: 7137342220738401881
+    second: cables_34
+  - first:
+      213: 8987532238503223228
+    second: cables_35
+  - first:
+      213: 5670600023258456031
+    second: cables_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cables_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 720
+        width: 379
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bfed7fd53264e90800000000000000
+      internalID: -7041902080849675399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_1
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 662
+        width: 27
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea57af374124c2b0800000000000000
+      internalID: -5565286649628763416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_2
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 662
+        width: 28
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5cd7ca276617c10800000000000000
+      internalID: 2049531948136515068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_3
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 662
+        width: 27
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a7835dcb3caa220800000000000000
+      internalID: 2498024159128877628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_4
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 660
+        width: 128
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7112d3720ed2efe0800000000000000
+      internalID: -1161121651793718915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 611
+        width: 379
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd8ed2c2c224eac0800000000000000
+      internalID: -3826895563469713992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_6
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 497
+        width: 380
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883f69605e53c9a80800000000000000
+      internalID: -8458826742334295160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_7
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 495
+        width: 26
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bd453f93b3d7520800000000000000
+      internalID: 2701380471573764866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_8
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 495
+        width: 105
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fe7998f41205250800000000000000
+      internalID: 5931277334741512042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_9
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 495
+        width: 104
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c405b87a1824f4440800000000000000
+      internalID: 4922226042368381004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_10
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 494
+        width: 128
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dc6be5834183850800000000000000
+      internalID: 6356853106373217576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 370
+        width: 205
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72eeaae19c10eac0800000000000000
+      internalID: -3828028270231756163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_12
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 370
+        width: 104
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68de68850f02b4f20800000000000000
+      internalID: 3407853759685389702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_13
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 368
+        width: 99
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004698d5f2aaacf50800000000000000
+      internalID: 6902516499308176384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_14
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 369
+        width: 91
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19cfcab0c21c7000800000000000000
+      internalID: 34923516089321756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_15
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 371
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305b8ad606b1d74f0800000000000000
+      internalID: -829476655395719933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_16
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 372
+        width: 99
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30db3d27354c8670800000000000000
+      internalID: 8542278696499400765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 289
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717f51dc5029e77f0800000000000000
+      internalID: -612891945662548201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_18
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d43c4d4d2ec3d60800000000000000
+      internalID: 7871415652467297690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_19
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 250
+        width: 76
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72abfa6bcf6ece3b0800000000000000
+      internalID: -5481752673345619417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_20
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 295
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac852b4381bc66c0800000000000000
+      internalID: -4148745979255485273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_21
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 221
+        width: 113
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c1467a67f668d10800000000000000
+      internalID: 2127510429384317977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 245
+        width: 205
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe408ab3a37a2e9c0800000000000000
+      internalID: -3899370458798619409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_23
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 244
+        width: 106
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229d0db5d9a1db7e0800000000000000
+      internalID: -1748211817197283038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_24
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 277
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e491cf1c8d22e35f0800000000000000
+      internalID: -775143771498342066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_25
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 244
+        width: 101
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0174ac97744f87a0800000000000000
+      internalID: -6372799667186142966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_26
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 249
+        width: 80
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d2e88ca693a2cd0800000000000000
+      internalID: -2582188305549480677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_27
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 99
+        width: 194
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde0172bb71cf1bd0800000000000000
+      internalID: -2657192518106411301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_28
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 140
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64be9aed9a1c6aa10800000000000000
+      internalID: 1920435226449406790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_29
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 97
+        width: 81
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a9004dd9c517420800000000000000
+      internalID: 2625981890670140025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 140
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c703590b17ce160800000000000000
+      internalID: 7056139719413890199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_31
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 97
+        width: 80
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99535fe4f1db0d3f0800000000000000
+      internalID: -877993985170917991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_32
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 137
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7447523455dfe420800000000000000
+      internalID: 2661580462397801595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_33
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 55
+        width: 110
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1590f1c1da03e620800000000000000
+      internalID: 2802095289172792605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_34
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 140
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956928b3feeec0360800000000000000
+      internalID: 7137342220738401881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_35
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 30
+        width: 141
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf1b53f3f02abc70800000000000000
+      internalID: 8987532238503223228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cables_36
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 96
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf54a15da402be40800000000000000
+      internalID: 5670600023258456031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cables_0: -7041902080849675399
+      cables_1: -5565286649628763416
+      cables_10: 6356853106373217576
+      cables_11: -3828028270231756163
+      cables_12: 3407853759685389702
+      cables_13: 6902516499308176384
+      cables_14: 34923516089321756
+      cables_15: -829476655395719933
+      cables_16: 8542278696499400765
+      cables_17: -612891945662548201
+      cables_18: 7871415652467297690
+      cables_19: -5481752673345619417
+      cables_2: 2049531948136515068
+      cables_20: -4148745979255485273
+      cables_21: 2127510429384317977
+      cables_22: -3899370458798619409
+      cables_23: -1748211817197283038
+      cables_24: -775143771498342066
+      cables_25: -6372799667186142966
+      cables_26: -2582188305549480677
+      cables_27: -2657192518106411301
+      cables_28: 1920435226449406790
+      cables_29: 2625981890670140025
+      cables_3: 2498024159128877628
+      cables_30: 7056139719413890199
+      cables_31: -877993985170917991
+      cables_32: 2661580462397801595
+      cables_33: 2802095289172792605
+      cables_34: 7137342220738401881
+      cables_35: 8987532238503223228
+      cables_36: 5670600023258456031
+      cables_4: -1161121651793718915
+      cables_5: -3826895563469713992
+      cables_6: -8458826742334295160
+      cables_7: 2701380471573764866
+      cables_8: 5931277334741512042
+      cables_9: 4922226042368381004
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
